@@ -1,0 +1,6 @@
+Student: Alex Johnson
+Course: CMSC 203 CRN 21410 Computer Science I
+Overall numeric average: 89.25
+Base letter grade: B
+Final letter grade: B+
+Default configuration used: false
